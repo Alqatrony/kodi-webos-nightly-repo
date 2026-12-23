@@ -1,14 +1,14 @@
 {
-  "sourceFilename": "org.xbmc.kodi_20261221-575c8718-master_arm.ipk",
-  "sourceUrl": "https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261221-575c8718-master_arm.ipk",
-  "sourceDate": "20261221",
-  "sourceCommit": "575c8718",
+  "sourceFilename": "org.xbmc.kodi_20261222-83d6cc29-master_arm.ipk",
+  "sourceUrl": "https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261222-83d6cc29-master_arm.ipk",
+  "sourceDate": "20261222",
+  "sourceCommit": "83d6cc29",
   "sameDayRevision": 0,
   "originalVersion": "22.90.701",
-  "trackingVersion": "26.12.210",
-  "upstreamSha256": "9625cd17aef7f1d2a50533081356323da7e1ecf885d7a8aba0625e42d7038d1b",
-  "repackedSha256": "ad9c4a6436e4b2391b28484398cc740ccffd4eb1825a5bafad10af4a068fa632",
-  "releaseTag": "nightly-20261221-575c8718",
-  "assetName": "org.xbmc.kodi_20261221-575c8718-homebrew_arm.ipk",
-  "updatedAt": "2026-12-22T00:30:03.301948+00:00"
+  "trackingVersion": "26.12.220",
+  "upstreamSha256": "d0ef85ff63d44340ef50772532cb206acd6bd8ad713c47f567d351fb018277a3",
+  "repackedSha256": "0ce721cfa8c1c513acc7c3c97f1f6b46ce0609646be9700a29f22e78901f25a2",
+  "releaseTag": "nightly-20261222-83d6cc29",
+  "assetName": "org.xbmc.kodi_20261222-83d6cc29-homebrew_arm.ipk",
+  "updatedAt": "2026-12-23T13:41:33.248472+00:00"
 }
