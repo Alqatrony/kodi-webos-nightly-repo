@@ -9,20 +9,20 @@
     {
       "id": "org.xbmc.kodi",
       "title": "Kodi Nightly",
-      "description": "Kodi webOS master nightly 2026-12-25 (45f368d3). Unofficial metadata-only repack for Homebrew Channel update detection. Kodi binaries come from Team Kodi's official nightly.",
+      "description": "Kodi webOS master nightly 2026-12-26 (98a0fe95). Unofficial metadata-only repack for Homebrew Channel update detection. Kodi binaries come from Team Kodi's official nightly.",
       "iconUri": "https://raw.githubusercontent.com/xbmc/xbmc/master/tools/webOS/packaging/largeIcon.png",
       "manifest": {
         "id": "org.xbmc.kodi",
-        "version": "26.12.250",
+        "version": "26.12.260",
         "type": "native",
         "title": "Kodi Nightly",
-        "appDescription": "Kodi webOS master nightly 2026-12-25 (45f368d3). Unofficial metadata-only repack for Homebrew Channel update detection. Kodi binaries come from Team Kodi's official nightly.",
+        "appDescription": "Kodi webOS master nightly 2026-12-26 (98a0fe95). Unofficial metadata-only repack for Homebrew Channel update detection. Kodi binaries come from Team Kodi's official nightly.",
         "iconUri": "https://raw.githubusercontent.com/xbmc/xbmc/master/tools/webOS/packaging/largeIcon.png",
-        "sourceUrl": "https://github.com/xbmc/xbmc/commit/45f368d3",
+        "sourceUrl": "https://github.com/xbmc/xbmc/commit/98a0fe95",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/Alqatrony/kodi-webos-nightly-repo/releases/download/nightly-20261225-45f368d3/org.xbmc.kodi_20261225-45f368d3-homebrew_arm.ipk",
+        "ipkUrl": "https://github.com/Alqatrony/kodi-webos-nightly-repo/releases/download/nightly-20261226-98a0fe95/org.xbmc.kodi_20261226-98a0fe95-homebrew_arm.ipk",
         "ipkHash": {
-          "sha256": "499eac89ac7045e0bcad87ecca24759cb6539ca005f6a1061a2e54337d148ac0"
+          "sha256": "d3e64e3e22418fae9fe293a241ea601db75d2b1ecfbb8f9acc27e5e394eb5abb"
         }
       }
     }
